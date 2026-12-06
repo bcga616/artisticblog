@@ -1,0 +1,23 @@
+media:
+  input: img
+  output: /img
+
+content:
+  - name: publicaciones
+    label: Mis Dibujos y Anuncios
+    path: publicaciones.json
+    type: file
+    format: json
+    list: true
+    fields:
+      - name: titulo
+        label: Título de la obra o anuncio
+        type: string
+        required: true
+      - name: imagen
+        label: Imagen / Dibujo
+        type: image
+        required: true
+      - name: descripcion
+        label: Descripción completa
+        type: text
