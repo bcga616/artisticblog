@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portfolio de Arte y Anuncios</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mynerve&family=Syne+Mono&display=swap" rel="stylesheet">
+
+
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/tituloransom.png" alt="Unpanzito">
+    </div>
+
+    <nav>
+        <a href="" class="nav-btn">
+            <img src="images/btn_publicaciones.webp" alt="publicaciones" class="nav-img">
+            <span class="sr-only">Publicaciones</span>
+        </a>
+        <a href="" class="nav-btn">
+            <img src="images/btn_anuncios.webp" alt="anuncios" class="nav-img">
+            <span class="sr-only">Anuncios</span>
+        </a>
+        <a href="" class="nav-btn">
+            <img src="images/btn_blog.webp" alt="blog" class="nav-img">
+            <span class="sr-only">Blog</span>
+        </a>
+        <a href="" class="nav-btn">
+            <img src="images/btn_portfolio.webp" alt="portfolio" class="nav-img">
+            <span class="sr-only">Portfolio</span>
+        </a>
+        <a href="" class="nav-btn">
+            <img src="images/btn_wiki.webp" alt="wiki" class="nav-img">
+            <span class="sr-only">Wiki</span>
+        </a>
+    </nav>
+
+</header>
+
+<main>
+    <div class="flex">
+    <section class="introduccion">
+        Bienvenido a mi rincon digital, soy Pan. En este sitio planeo publicar todo lo relacionado a mi arte, ya sean dibujos u otros proyectos artisticos como Blender, escritura o videojuegos. <br>
+        Cree este sitio web desde cero para tener completa libertad para diseñar y agregar todas las secciones que necesite.
+    </section>
+    <section class="redes">
+        <a href="">Instagram</a>
+        <a href="">Tumblr</a>
+        <a href="">Newgrounds</a>
+        <a href="">Comisiones</a>
+    </section></div>
+
+    <section id="dibujos" class="seccion-dibujos">
+        <h2>Publicaciones recientes</h2>
+
+        <div id="contenedor-dibujos" class="galeria-grid"></div>
+    </section>
+
+
+
+</main>
+
+<footer>
+        <p>&copy; 2026 - Todos los derechos reservados.</p>
+</footer>
+
+    <dialog id="modal-publicacion" class="modal-instagram">
+    <div class="modal-contenido">
+        <button id="cerrar-modal" class="btn-cerrar">&times;</button>
+        
+        <div class="modal-imagen-contenedor">
+            <img id="modal-img" src="" alt="">
+        </div>
+        
+        <div class="modal-info">
+            <h3 id="modal-titulo"></h3>
+            <p id="modal-descripcion"></p>
+        </div>
+    </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>

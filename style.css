@@ -1,0 +1,268 @@
+:root {
+    --color-fondo: #bc9292;
+    --color-texto: #222222;
+    --color-tarjeta: #ffffff;
+    --color-acento: #ff4757; /* Color para enlaces o botones */
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --fuente-secundaria: "Syne Mono", monospace;
+    --fuente-terciaria: "Mynerve", cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-fondo);
+    background-image: url(https://i.pinimg.com/1200x/1c/15/19/1c1519aac5d0e954e815b0a3b4139202.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    font-weight: 400;
+}
+
+header{
+    width: 60em;
+    height: fit-content;
+    margin: auto;
+}
+
+header .logo{
+    background-image: url('https://i.pinimg.com/1200x/89/30/b9/8930b972228a72a621d1ed8bed69c953.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 10em;
+    border: 20px solid black;
+    border-image: url(images/metal.webp) 10%  round;
+    align-content: center;
+    text-align: center;
+}
+
+
+nav {
+  display: flex;
+  align-items: center;     
+  justify-content: center;  
+  gap: 20px;                
+  flex-wrap: wrap;
+  margin: 8px 0px; 
+}
+
+/* El enlace que envuelve a la imagen */
+.nav-btn {
+  display: inline-block;
+  transition: transform 0.2s ease; /* Para que la animación de interacción sea suave */
+}
+
+/* La magia del reescalado para las imágenes */
+.nav-img {
+  display: block;
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.nav-btn:hover {
+  transform: scale(1.05) rotate(1deg);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+main{
+    width: 60em;
+    margin: auto;
+    background-color: #d6d6d600;
+    border: 40px solid black;
+    border-image: url(images/metal.webp) 20% fill round;
+    color: white;
+    font-family: var(--fuente-terciaria);
+}
+
+#dibujos{
+  background-image: url(https://i.pinimg.com/736x/b5/bd/de/b5bdde0d62aa77240da1fa0ee256dc17.jpg);
+}
+
+
+.flex{
+  display: flex;
+  gap: 20px;
+}
+.introduccion{
+  font-size: larger;
+  color: #ece8df;
+  padding: 10px;
+  background-repeat: repeat-y;
+  background-size: cover;
+  background-position: center;
+}
+
+.redes{
+  background-image: url(images/papelito.png);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  width: 55%;
+  gap: 6px;
+  align-items: center;
+  font-size: larger;
+}
+
+.seccion-dibujos {
+    padding: 20px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 5%;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Estilo para cada tarjeta individual de dibujo (se inyectarán con JS) */
+.tarjeta {
+    background-color: var(--color-tarjeta);
+    background-image: url(https://i.pinimg.com/736x/58/40/17/584017647ce02c6fc54107fdc63f88cc.jpg);
+    overflow: hidden;
+}
+
+.tarjeta:hover {
+    cursor: pointer;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Evita que la imagen se deforme, la recorta estéticamente */
+    display: block;
+    padding: 10px;
+}
+
+.tarjeta h3 {
+    padding: 15px 15px 5px 15px;
+    font-size: 1.2rem;
+    color: #000000;
+}
+
+.tarjeta p {
+    padding: 0 15px 15px 15px;
+    color: #000000;
+    font-size: 0.95rem;
+}
+
+
+
+.links-grupos ul,
+.links-personajes ul {
+  list-style: none;
+  padding: 0;
+  columns: 180px; /* Ajusta el ancho mínimo de cada columna */
+  column-gap: 20px;
+}
+
+.links-grupos li,
+.links-personajes li {
+  padding-bottom: 6px;
+}
+
+/* ==========================================================================
+   6. MODAL ESTILO INSTAGRAM (<dialog>)
+   ========================================================================== */
+.modal-instagram {
+    border: none;
+    border-radius: 12px;
+    padding: 0;
+    max-width: 900px;
+    width: 90%;
+    margin: auto;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+/* El fondo oscuro detrás del modal */
+.modal-instagram::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(3px);
+}
+
+.modal-contenido {
+    display: flex;
+    flex-direction: row;
+    height: 75vh;
+    max-height: 650px;
+    position: relative;
+}
+
+.modal-imagen-contenedor {
+    flex: 1.5;
+    background-color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.modal-imagen-contenedor img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Muestra el dibujo completo sin recortarlo */
+}
+
+.modal-info {
+    flex: 1;
+    padding: 30px;
+    background-color: var(--color-tarjeta);
+    overflow-y: auto; /* Permite hacer scroll si la descripción es muy larga */
+}
+
+.modal-info h3 {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.btn-cerrar {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.8);
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* Añade manito de clic a las tarjetas de la galería */
+.tarjeta {
+    cursor: pointer;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+    .modal-contenido {
+        flex-direction: column;
+        height: 85vh;
+    }
+    .modal-imagen-contenedor {
+        flex: 1.2;
+    }
+}
